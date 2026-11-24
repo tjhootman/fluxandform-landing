@@ -109,21 +109,25 @@ section deliberately does not share the item rhythm of the BUILDING section.
 
 Section label: `BUILDING`. No count in the label.
 
+> **Bygone**
+> A daily pass through your camera roll. Thirty at a time, oldest first, keep or delete.
+> You're clearing space, and walking back through your years to do it.
+>
 > **Inkling**
 > A calmer place to think. Talk to it and it writes down what you said, without sending
 > a word anywhere.
 >
-> **Greenroom**
-> A quieter place to talk about film. Connection over collection.
->
 > **Nightfall**
 > A narrator and moderator for Werewolf, so nobody has to sit out to run the game.
+>
+> **Greenroom**
+> A quieter place to talk about film. Connection over collection.
 >
 > **VibeDeck**
 > Everyone at the party gets a say in what plays next. The host runs Apple Music, the
 > room votes, the queue moves live.
 
-All four are currently `building`.
+All five are currently `building`.
 
 ### Section: Background
 

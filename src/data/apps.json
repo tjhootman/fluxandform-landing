@@ -1,5 +1,15 @@
 [
   {
+    "slug": "bygone",
+    "name": "Bygone",
+    "blurb": "A daily pass through your camera roll. Thirty at a time, oldest first, keep or delete. You're clearing space, and walking back through your years to do it.",
+    "status": "building",
+    "accent": "#E8A04A",
+    "appStoreUrl": null,
+    "testFlightUrl": null,
+    "siteUrl": "https://bygone.fluxandform.io"
+  },
+  {
     "slug": "inkling",
     "name": "Inkling",
     "blurb": "A calmer place to think. Talk to it and it writes down what you said, without sending a word anywhere.",
