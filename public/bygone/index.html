@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bygone: Photo Cleanup</title>
+<meta name="description" content="Clean up your camera roll, three minutes a day. Nothing gets deleted until you've seen it. One purchase, never a subscription.">
+<meta name="theme-color" content="#13110F">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<div class="page home">
+  <header class="mast">
+    <a class="lockup" href="index.html" aria-label="Bygone"><img class="icon" src="icon.svg" alt=""><img class="word" src="wordmark.svg" alt="Bygone"></a>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div class="pitch">
+        <h1 class="lead">Clean up your camera roll, three minutes a day. Nothing gets deleted until you've seen it. One purchase, never a subscription.</h1>
+
+        <!-- Hidden until the App Store pre-order page exists (Todd, 2026-11-15). Then uncomment with
+             its link; after release, the product page.
+        <a class="button" href="[App Store link]">On the App Store</a> -->
+      </div>
+
+      <!-- The store screenshots' first set, on the demo's photos (Todd, 2026-12-05: fine for beta).
+           The number, a decision, the review: the store's 1, 2 and 3, the review in place of the
+           walk (Todd, 2026-12-05). Before launch, TECH_DEBT #29 may swap the photos; then remake
+           these from scripts/store-shots.sh's output (docs/STORE_LISTING.md). -->
+      <ul class="shots" aria-label="Screenshots" tabindex="0">
+        <li class="shot"><img src="shots/1-number.jpg" width="800" height="1738" alt="A session's close: 6.24 GB removed, frees up in 30 days."></li>
+        <li class="shot"><img src="shots/2-decision.jpg" width="800" height="1738" alt="A decision: one photo, dated Sep 6, 2013, to keep or let go."></li>
+        <li class="shot"><img src="shots/3-review.jpg" width="800" height="1738" alt="The review before deleting: three photos to let go, and any can be tapped to keep it instead."></li>
+      </ul>
+
+      <div class="claims-wrap">
+        <ul class="claims">
+          <li>One purchase, no subscription.</li>
+          <li>You see everything you delete.</li>
+          <li>Data Not Collected.</li>
+          <li>It's designed to end. We hope you finish.</li>
+        </ul>
+
+        <p class="caveat">Deletions go to Recently Deleted for 30 days. Nothing is ever really gone.</p>
+      </div>
+    </div>
+
+    <!-- Two lines, the shape of a session's close (Todd, 2026-12-05; was the long pitch line's last
+         sentence, whose lost afternoon argued with the headline's three minutes). -->
+    <p class="closing-line">You end up somewhere in&nbsp;2016.<br>Tomorrow picks up where you left off.</p>
+  </main>
+
+  <footer class="foot">
+    <nav aria-label="Pages">
+      <a href="privacy.html">Privacy</a>
+      <a href="support.html">Support</a>
+    </nav>
+    <p class="copyright">© 2026 Flux &amp; Form, LLC</p>
+  </footer>
+</div>
+</body>
+</html>
