@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-label="Bygone app icon">
+<!-- The app icon, A: the token sheet's icon-A symbol (bygone-tokens.html § Brand), unchanged. -->
+<defs>
+    <radialGradient id="iA-glowTL" cx="300" cy="150" r="640" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F6C27A" stop-opacity="0.580"/><stop offset=".28" stop-color="#E8A04A" stop-opacity="0.200"/><stop offset=".6" stop-color="#E8A04A" stop-opacity="0.050"/><stop offset="1" stop-color="#E8A04A" stop-opacity="0"/></radialGradient>
+    <radialGradient id="iA-glowTop" cx="512" cy="-40" r="640" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F6C27A" stop-opacity="0.500"/><stop offset=".3" stop-color="#E8A04A" stop-opacity="0.180"/><stop offset=".65" stop-color="#E8A04A" stop-opacity="0.040"/><stop offset="1" stop-color="#E8A04A" stop-opacity="0"/></radialGradient>
+    <radialGradient id="iA-glowCorner" cx="296" cy="335" r="440" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F6C27A" stop-opacity="0.650"/><stop offset=".3" stop-color="#E8A04A" stop-opacity="0.200"/><stop offset=".8" stop-color="#E8A04A" stop-opacity="0"/></radialGradient>
+    <radialGradient id="iA-dark" cx="296" cy="335" r="640" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#13110F" stop-opacity="0"/><stop offset=".3" stop-color="#13110F" stop-opacity="0"/><stop offset=".8" stop-color="#13110F" stop-opacity=".92"/><stop offset="1" stop-color="#13110F" stop-opacity="1"/></radialGradient>
+    <linearGradient id="iA-room" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5A6884"/><stop offset=".4" stop-color="#9487A0"/><stop offset=".652" stop-color="#E2A770"/><stop offset=".678" stop-color="#4C4756"/><stop offset="1" stop-color="#2E2B34"/></linearGradient>
+    <linearGradient id="iA-develop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5A6884"/><stop offset=".4" stop-color="#9487A0"/><stop offset=".652" stop-color="#E2A770"/><stop offset=".678" stop-color="#4C4756"/><stop offset="1" stop-color="#2E2B34"/></linearGradient>
+    <radialGradient id="iA-undev" cx=".5" cy=".5" r=".72">
+      <stop offset="0" stop-color="#13110F" stop-opacity="0"/><stop offset=".35" stop-color="#13110F" stop-opacity=".05"/><stop offset="1" stop-color="#13110F" stop-opacity=".8"/></radialGradient>
+    <linearGradient id="iA-duskPhoto" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4A4756"/><stop offset="1" stop-color="#23212A"/></linearGradient>
+    <linearGradient id="iA-light" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F6C27A" stop-opacity=".28"/><stop offset=".45" stop-color="#F6C27A" stop-opacity="0"/><stop offset="1" stop-color="#1B1A24" stop-opacity=".40"/></linearGradient>
+    <filter id="iA-blur" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="48"/></filter>
+    <filter id="iA-blurL" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="34"/></filter></defs><rect width="1024" height="1024" fill="#13110F"/><rect width="1024" height="1024" fill="url(#iA-glowTL)"/><g transform="rotate(-7 512 512)"><rect x="286" y="226" width="480" height="590" rx="10" fill="#07070B" opacity="0.8" filter="url(#iA-blur)"/><rect x="272" y="196" width="480" height="590" rx="10" fill="#EDE6DA"/><rect x="302" y="226" width="420" height="420" fill="url(#iA-room)"/><rect x="272" y="196" width="480" height="590" rx="10" fill="url(#iA-light)"/></g>
+</svg>
